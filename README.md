@@ -20,4 +20,5 @@ This Java Spring Boot application provides RESTful APIs to manage employee recor
 - Maven or Gradle
 
 ## License
-MIT License
+This project is licensed under the Creative Commons License. See the LICENSE file for details.
+
